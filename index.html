@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website pendaftaran anggota baru Organisasi Mahasiswa">
+  <title>Pendaftaran Anggota | ORMAWA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#beranda"><span class="brand-mark">O</span> ORMAWA</a>
+      <nav aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#daftar">Pendaftaran</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-content">
+        <p class="eyebrow">ORGANISASI MAHASISWA</p>
+        <h1>Berkarya, Bertumbuh,<br><span>Berdampak Bersama.</span></h1>
+        <p class="hero-copy">Ruang untuk belajar, berkolaborasi, dan mengembangkan potensi diri melalui kegiatan positif di lingkungan kampus.</p>
+        <a class="button button-primary" href="#daftar">Daftar Menjadi Anggota</a>
+      </div>
+    </section>
+
+    <section class="section" id="tentang">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">TENTANG KAMI</p>
+          <h2>Membangun mahasiswa yang aktif dan inspiratif</h2>
+        </div>
+        <div>
+          <p>ORMAWA merupakan wadah bagi mahasiswa untuk mengembangkan kemampuan, memperluas relasi, dan berkontribusi bagi lingkungan kampus maupun masyarakat.</p>
+          <h3>Tujuan organisasi</h3>
+          <ul class="goal-list">
+            <li>Mengembangkan kemampuan kepemimpinan dan kerja sama.</li>
+            <li>Mendorong kreativitas serta kemampuan berorganisasi.</li>
+            <li>Mewujudkan kegiatan yang bermanfaat bagi kampus dan masyarakat.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="kegiatan">
+      <div class="container">
+        <p class="eyebrow">KEGIATAN</p>
+        <h2>Belajar melalui pengalaman</h2>
+        <div class="activity-grid">
+          <article class="activity-card"><div class="activity-icon">✦</div><h3>Pelatihan Organisasi</h3><p>Melatih kepemimpinan, komunikasi, dan kerja sama tim.</p></article>
+          <article class="activity-card"><div class="activity-icon">◎</div><h3>Pengabdian Masyarakat</h3><p>Berpartisipasi dalam kegiatan sosial dan lingkungan.</p></article>
+          <article class="activity-card"><div class="activity-icon">↗</div><h3>Seminar & Diskusi</h3><p>Menambah wawasan melalui diskusi dan berbagi pengetahuan.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="daftar">
+      <div class="container form-layout">
+        <div class="form-intro">
+          <p class="eyebrow">PENDAFTARAN ANGGOTA BARU</p>
+          <h2>Mulai perjalanan organisasimu.</h2>
+          <p>Isi formulir berikut dengan data yang benar. Panitia akan menggunakan informasi ini untuk proses pendataan calon anggota.</p>
+          <div class="notice"><strong>Perhatian</strong><br>Pastikan alamat email aktif dan seluruh data sudah diperiksa sebelum mengirim formulir.</div>
+        </div>
+
+        <form id="registrationForm" class="registration-form" novalidate>
+          <div class="field">
+            <label for="nama">Nama lengkap <span>*</span></label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+            <small class="error" id="namaError"></small>
+          </div>
+          <div class="field">
+            <label for="nim">NIM <span>*</span></label>
+            <input type="text" id="nim" name="nim" placeholder="Masukkan NIM" required>
+            <small class="error" id="nimError"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email <span>*</span></label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+            <small class="error" id="emailError"></small>
+          </div>
+          <div class="field">
+            <label for="prodi">Program studi <span>*</span></label>
+            <input type="text" id="prodi" name="prodi" placeholder="Contoh: Teknik Informatika" required>
+            <small class="error" id="prodiError"></small>
+          </div>
+          <div class="field">
+            <label for="alasan">Alasan bergabung <span>*</span></label>
+            <textarea id="alasan" name="alasan" rows="4" placeholder="Ceritakan alasan kamu ingin bergabung..." required></textarea>
+            <small class="error" id="alasanError"></small>
+          </div>
+          <button class="button button-primary submit-button" type="submit">Kirim Pendaftaran</button>
+          <p class="form-footnote">Kolom bertanda (*) wajib diisi.</p>
+          <div id="successMessage" class="success-message" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>ORMAWA</strong> — Organisasi Mahasiswa</p>
+      <p>© 2026 ORMAWA. Website pendaftaran anggota.</p>
+    </div>
+  </footer>
+</body>
+</html>
